@@ -3,8 +3,8 @@ package mapping
 import (
 	dtoBook "github.com/DVV-15324/witches-book/internal/book/dto/response"
 	modelBook "github.com/DVV-15324/witches-book/internal/book/model"
+	domainBook "github.com/DVV-15324/witches-book/internal/shared/domain"
 	"github.com/DVV-15324/witches-book/internal/shared/utils"
-	domainBook "github.com/DVV-15324/witches-book/pkg/shared/domain"
 	w_utils "github.com/DVV-15324/witches/pkg/core/utils"
 )
 

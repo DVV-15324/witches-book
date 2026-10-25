@@ -3,7 +3,7 @@ package handler
 import (
 	"context"
 	"github.com/DVV-15324/witches-book/cmd/server/core"
-	domainBook "github.com/DVV-15324/witches-book/pkg/shared/domain"
+	domainBook "github.com/DVV-15324/witches-book/internal/shared/domain"
 	w_resp "github.com/DVV-15324/witches/pkg/core/response"
 	w_utils "github.com/DVV-15324/witches/pkg/core/utils"
 )

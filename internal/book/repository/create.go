@@ -3,7 +3,7 @@ package repository
 import (
 	"context"
 	"github.com/DVV-15324/witches-book/internal/book/mapping"
-	domainBook "github.com/DVV-15324/witches-book/pkg/shared/domain"
+	domainBook "github.com/DVV-15324/witches-book/internal/shared/domain"
 )
 
 func (r *BookRepository) Create(ctx context.Context, e *domainBook.Book) error {

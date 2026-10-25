@@ -2,7 +2,7 @@ package usecase
 
 import (
 	"context"
-	modelBook "github.com/DVV-15324/witches-book/pkg/shared/domain"
+	modelBook "github.com/DVV-15324/witches-book/internal/shared/domain"
 	w_resp "github.com/DVV-15324/witches/pkg/core/response"
 	w_utils "github.com/DVV-15324/witches/pkg/core/utils"
 	"time"

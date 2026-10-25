@@ -2,7 +2,7 @@ package usecase
 
 import (
 	"context"
-	domainBook "github.com/DVV-15324/witches-book/pkg/shared/domain"
+	domainBook "github.com/DVV-15324/witches-book/internal/shared/domain"
 	w_utils "github.com/DVV-15324/witches/pkg/core/utils"
 )
 
